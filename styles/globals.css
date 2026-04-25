@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #4F6BED;
+  --primary-light: #EEF1FF;
+  --primary-dark: #3651C9;
+  --accent: #7B8FF7;
+  --green: #22C55E;
+  --green-bg: #DCFCE7;
+  --yellow: #EAB308;
+  --yellow-bg: #FEF9C3;
+  --red: #EF4444;
+  --red-bg: #FEE2E2;
+  --navbar-height: 72px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F9FAFB;
+  color: #1F2937;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F3F4F6; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+
+/* Toast overrides */
+.hot-toast-root { font-family: 'Inter', sans-serif !important; }
